@@ -1,7 +1,0 @@
-{
-  "name": "K.S. School of Business Management & Information Technology",
-  "description": "Official website of K.S. School, offering Integrated MBA and M.Sc. (CA & IT) programs at Gujarat University. Established in 1993.",
-  "requestFramePermissions": [
-    "geolocation"
-  ]
-}
